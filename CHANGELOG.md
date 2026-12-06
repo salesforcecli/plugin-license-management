@@ -1,3 +1,9 @@
+## [1.1.47](https://github.com/salesforcecli/plugin-license-management/compare/1.1.46...1.1.47) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([9873341](https://github.com/salesforcecli/plugin-license-management/commit/987334198e8c461e4f6bb393684c6f97ac34a24f))
+
 ## [1.1.46](https://github.com/salesforcecli/plugin-license-management/compare/1.1.45...1.1.46) (2026-12-06)
 
 ### Bug Fixes
