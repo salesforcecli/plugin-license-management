@@ -1,3 +1,9 @@
+## [1.1.46](https://github.com/salesforcecli/plugin-license-management/compare/1.1.45...1.1.46) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.21.0 to 8.23.1 ([1eeea2d](https://github.com/salesforcecli/plugin-license-management/commit/1eeea2dc342fcae4c534541e132b5c48d8d46933))
+
 ## [1.1.45](https://github.com/salesforcecli/plugin-license-management/compare/1.1.44...1.1.45) (2026-12-06)
 
 ### Bug Fixes
