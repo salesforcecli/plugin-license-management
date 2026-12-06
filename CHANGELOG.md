@@ -1,3 +1,9 @@
+## [1.1.45](https://github.com/salesforcecli/plugin-license-management/compare/1.1.44...1.1.45) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump websocket-driver from 0.7.5 to 0.8.3 ([4a4299e](https://github.com/salesforcecli/plugin-license-management/commit/4a4299e6ff8b0f7da745e2f3a6f43f76edce2936))
+
 ## [1.1.44](https://github.com/salesforcecli/plugin-license-management/compare/1.1.43...1.1.44) (2026-11-15)
 
 ### Bug Fixes
