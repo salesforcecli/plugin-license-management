@@ -1,3 +1,9 @@
+## [1.1.48](https://github.com/salesforcecli/plugin-license-management/compare/1.1.47...1.1.48) (2026-12-18)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([827433d](https://github.com/salesforcecli/plugin-license-management/commit/827433d8f80562dd78e30d81417d7e744de8911d))
+
 ## [1.1.47](https://github.com/salesforcecli/plugin-license-management/compare/1.1.46...1.1.47) (2026-12-06)
 
 ### Bug Fixes
