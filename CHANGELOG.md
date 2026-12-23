@@ -1,3 +1,9 @@
+## [1.1.49](https://github.com/salesforcecli/plugin-license-management/compare/1.1.48...1.1.49) (2026-12-23)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([6050e5f](https://github.com/salesforcecli/plugin-license-management/commit/6050e5f4a9176b21f5a4aaa908284c8685c3771c))
+
 ## [1.1.48](https://github.com/salesforcecli/plugin-license-management/compare/1.1.47...1.1.48) (2026-12-18)
 
 ### Bug Fixes
